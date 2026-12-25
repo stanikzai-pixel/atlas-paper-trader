@@ -11,8 +11,8 @@
     "ETHUSDT": 1796123340000
   },
   "last_hour": {
-    "BTCUSDT": 1798156800000,
-    "ETHUSDT": 1798156800000
+    "BTCUSDT": 1798182000000,
+    "ETHUSDT": 1798182000000
   },
   "trades": [
     {
@@ -329,10 +329,6 @@
     }
   ],
   "equity_history": [
-    {
-      "utc": "2026-11-04T22:24:51+00:00",
-      "equity": 1003.776772
-    },
     {
       "utc": "2026-11-04T23:22:48+00:00",
       "equity": 1003.776772
@@ -2328,23 +2324,27 @@
     {
       "utc": "2026-12-25T00:55:02+00:00",
       "equity": 1067.930052
+    },
+    {
+      "utc": "2026-12-25T07:37:33+00:00",
+      "equity": 1067.930052
     }
   ],
-  "last_checked": "2026-12-25T00:55:02+00:00",
-  "last_success": "2026-12-25T00:55:02+00:00",
+  "last_checked": "2026-12-25T07:37:33+00:00",
+  "last_success": "2026-12-25T07:37:33+00:00",
   "last_error": null,
   "status": "WARNING",
-  "checks": 827,
+  "checks": 828,
   "last_prices": {
-    "BTCUSDT": 49323.9,
-    "ETHUSDT": 1559.66
+    "BTCUSDT": 49593.2,
+    "ETHUSDT": 1569.71
   },
   "warnings": [
     "BTCUSDT: minute data gap >950m; no entries; exit prices unverified",
     "ETHUSDT: minute data gap >950m; no entries; exit prices unverified",
-    "BTCUSDT: missed 3 hourly close(s); skipped stale signals",
-    "BTCUSDT: signal too old (55 minutes); skipped entry",
-    "ETHUSDT: missed 3 hourly close(s); skipped stale signals",
-    "ETHUSDT: signal too old (55 minutes); skipped entry"
+    "BTCUSDT: missed 6 hourly close(s); skipped stale signals",
+    "BTCUSDT: signal too old (38 minutes); skipped entry",
+    "ETHUSDT: missed 6 hourly close(s); skipped stale signals",
+    "ETHUSDT: signal too old (38 minutes); skipped entry"
   ]
 }
